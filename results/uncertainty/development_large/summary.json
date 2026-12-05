@@ -1,0 +1,304 @@
+{
+ "instance": "development_large",
+ "scenarios": 30,
+ "jobs": 40,
+ "operations": 128,
+ "policies": {
+  "Fixed-Rule": {
+   "makespan_mean": 355.8533097892934,
+   "makespan_sd": 11.158766017572907,
+   "makespan_p90": 371.28933168937345,
+   "makespan_max": 382.03454214608,
+   "nominal_makespan": 339.0,
+   "twt_mean": 4430.343751139265,
+   "twt_p90": 4799.729837091568,
+   "on_time_mean": 0.5158333333333334,
+   "machine_changes_mean": 0.0,
+   "scenarios_with_hard_constraint_violations": 0,
+   "start_shifts_mean": 38.96666666666667,
+   "replans_mean": 0.0,
+   "replan_failures_total": 0,
+   "planner_seconds_mean": 0.0
+  },
+  "Replan-Rule": {
+   "makespan_mean": 344.8935722760528,
+   "makespan_sd": 13.892197626079053,
+   "makespan_p90": 358.48532692687434,
+   "makespan_max": 369.54041515625664,
+   "nominal_makespan": 339.0,
+   "twt_mean": 4258.905281658077,
+   "twt_p90": 4858.012179422735,
+   "on_time_mean": 0.4966666666666667,
+   "machine_changes_mean": 11.866666666666667,
+   "scenarios_with_hard_constraint_violations": 0,
+   "start_shifts_mean": 40.0,
+   "replans_mean": 2.033333333333333,
+   "replan_failures_total": 0,
+   "planner_seconds_mean": 0.0012000000000000001
+  },
+  "Fixed-Tabu": {
+   "makespan_mean": 305.9583395268288,
+   "makespan_sd": 9.124650124230675,
+   "makespan_p90": 314.9338639478318,
+   "makespan_max": 323.7430185093419,
+   "nominal_makespan": 290.0,
+   "twt_mean": 9572.23619835235,
+   "twt_p90": 10431.661827821365,
+   "on_time_mean": 0.16166666666666665,
+   "machine_changes_mean": 0.0,
+   "scenarios_with_hard_constraint_violations": 0,
+   "start_shifts_mean": 29.4,
+   "replans_mean": 0.0,
+   "replan_failures_total": 0,
+   "planner_seconds_mean": 0.0
+  },
+  "Replan-Tabu": {
+   "makespan_mean": 298.7110532503115,
+   "makespan_sd": 6.182504869637502,
+   "makespan_p90": 305.1220743594348,
+   "makespan_max": 308.78188866826406,
+   "nominal_makespan": 290.0,
+   "twt_mean": 8497.993460458047,
+   "twt_p90": 9479.330163103572,
+   "on_time_mean": 0.15666666666666665,
+   "machine_changes_mean": 15.5,
+   "scenarios_with_hard_constraint_violations": 0,
+   "start_shifts_mean": 41.06666666666667,
+   "replans_mean": 1.6,
+   "replan_failures_total": 0,
+   "planner_seconds_mean": 0.6549999999999999
+  },
+  "Fixed-TabuTW": {
+   "makespan_mean": 303.01162547449337,
+   "makespan_sd": 7.796082378044147,
+   "makespan_p90": 311.1742713298406,
+   "makespan_max": 317.71421394535395,
+   "nominal_makespan": 290.0,
+   "twt_mean": 3877.2474048818044,
+   "twt_p90": 4505.794275273946,
+   "on_time_mean": 0.38083333333333336,
+   "machine_changes_mean": 0.0,
+   "scenarios_with_hard_constraint_violations": 0,
+   "start_shifts_mean": 32.6,
+   "replans_mean": 0.0,
+   "replan_failures_total": 0,
+   "planner_seconds_mean": 0.0
+  },
+  "Replan-TabuTW": {
+   "makespan_mean": 296.04594620708616,
+   "makespan_sd": 8.195902061367326,
+   "makespan_p90": 307.4473603485294,
+   "makespan_max": 316.0136892473855,
+   "nominal_makespan": 290.0,
+   "twt_mean": 3953.4821951461367,
+   "twt_p90": 5102.449844124083,
+   "on_time_mean": 0.3549999999999999,
+   "machine_changes_mean": 15.133333333333333,
+   "scenarios_with_hard_constraint_violations": 0,
+   "start_shifts_mean": 45.3,
+   "replans_mean": 1.8666666666666667,
+   "replan_failures_total": 0,
+   "planner_seconds_mean": 5.716266666666667
+  }
+ },
+ "paired": {
+  "Replan-Rule vs Fixed-Rule": {
+   "makespan": {
+    "mean_diff": -10.959737513240722,
+    "ci95": [
+     -15.749571682248042,
+     -6.173696328056016
+    ],
+    "a_better": 21,
+    "tie": 2,
+    "b_better": 7
+   },
+   "twt": {
+    "mean_diff": -171.43846948118832,
+    "ci95": [
+     -315.3835597162812,
+     -27.60152294230968
+    ],
+    "a_better": 19,
+    "tie": 2,
+    "b_better": 9
+   }
+  },
+  "Replan-Tabu vs Fixed-Tabu": {
+   "makespan": {
+    "mean_diff": -7.2472862765173485,
+    "ci95": [
+     -10.425122187147249,
+     -4.23662110458795
+    ],
+    "a_better": 22,
+    "tie": 4,
+    "b_better": 4
+   },
+   "twt": {
+    "mean_diff": -1074.2427378942991,
+    "ci95": [
+     -1472.6137556143285,
+     -719.822079883301
+    ],
+    "a_better": 25,
+    "tie": 4,
+    "b_better": 1
+   }
+  },
+  "Replan-TabuTW vs Fixed-TabuTW": {
+   "makespan": {
+    "mean_diff": -6.965679267407186,
+    "ci95": [
+     -10.35806220135146,
+     -3.4836807903693896
+    ],
+    "a_better": 21,
+    "tie": 3,
+    "b_better": 6
+   },
+   "twt": {
+    "mean_diff": 76.2347902643323,
+    "ci95": [
+     -110.55041516987104,
+     273.0923125035584
+    ],
+    "a_better": 16,
+    "tie": 3,
+    "b_better": 11
+   }
+  },
+  "Fixed-Tabu vs Fixed-Rule": {
+   "makespan": {
+    "mean_diff": -49.89497026246466,
+    "ci95": [
+     -54.71700687639743,
+     -45.28605222099063
+    ],
+    "a_better": 30,
+    "tie": 0,
+    "b_better": 0
+   },
+   "twt": {
+    "mean_diff": 5141.892447213083,
+    "ci95": [
+     4908.35177643172,
+     5370.762134909342
+    ],
+    "a_better": 0,
+    "tie": 0,
+    "b_better": 30
+   }
+  },
+  "Replan-Tabu vs Replan-Rule": {
+   "makespan": {
+    "mean_diff": -46.18251902574129,
+    "ci95": [
+     -50.96385643467825,
+     -40.930077222947
+    ],
+    "a_better": 30,
+    "tie": 0,
+    "b_better": 0
+   },
+   "twt": {
+    "mean_diff": 4239.0881787999715,
+    "ci95": [
+     3835.4799800014184,
+     4642.367027391582
+    ],
+    "a_better": 0,
+    "tie": 0,
+    "b_better": 30
+   }
+  },
+  "Fixed-TabuTW vs Fixed-Tabu": {
+   "makespan": {
+    "mean_diff": -2.9467140523354507,
+    "ci95": [
+     -5.933445408451769,
+     0.27201950113003837
+    ],
+    "a_better": 20,
+    "tie": 2,
+    "b_better": 8
+   },
+   "twt": {
+    "mean_diff": -5694.988793470545,
+    "ci95": [
+     -5903.294987340661,
+     -5480.355308490049
+    ],
+    "a_better": 30,
+    "tie": 0,
+    "b_better": 0
+   }
+  },
+  "Replan-TabuTW vs Replan-Tabu": {
+   "makespan": {
+    "mean_diff": -2.665107043225288,
+    "ci95": [
+     -6.028719148593655,
+     0.8072139995233358
+    ],
+    "a_better": 17,
+    "tie": 0,
+    "b_better": 13
+   },
+   "twt": {
+    "mean_diff": -4544.511265311912,
+    "ci95": [
+     -4898.744228255117,
+     -4144.918427240069
+    ],
+    "a_better": 30,
+    "tie": 0,
+    "b_better": 0
+   }
+  },
+  "Fixed-TabuTW vs Fixed-Rule": {
+   "makespan": {
+    "mean_diff": -52.841684314800105,
+    "ci95": [
+     -57.722506383721075,
+     -48.118200416054975
+    ],
+    "a_better": 30,
+    "tie": 0,
+    "b_better": 0
+   },
+   "twt": {
+    "mean_diff": -553.0963462574604,
+    "ci95": [
+     -707.3739042463723,
+     -392.92413120331855
+    ],
+    "a_better": 27,
+    "tie": 0,
+    "b_better": 3
+   }
+  },
+  "Replan-TabuTW vs Replan-Rule": {
+   "makespan": {
+    "mean_diff": -48.84762606896658,
+    "ci95": [
+     -53.76593566390439,
+     -43.720596575547326
+    ],
+    "a_better": 30,
+    "tie": 0,
+    "b_better": 0
+   },
+   "twt": {
+    "mean_diff": -305.4230865119398,
+    "ci95": [
+     -545.5396255983845,
+     -57.76828159860756
+    ],
+    "a_better": 20,
+    "tie": 0,
+    "b_better": 10
+   }
+  }
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "instance": "development_large",
+ "operations": 128,
+ "jobs": 40,
+ "load_seconds": 0.003,
+ "rule": {
+  "makespan": 339.0,
+  "twt": 3651.0,
+  "on_time": 0.575,
+  "utilization": {
+   "CUT_1": 0.5634218289085545,
+   "CUT_2": 0.5899705014749262,
+   "CUT_3": 0.3893805309734513,
+   "DRILL_1": 0.7581120943952803,
+   "DRILL_2": 0.8082595870206489,
+   "MILL_1": 0.6224188790560472,
+   "MILL_2": 0.6902654867256637,
+   "FINISH_1": 0.7669616519174042,
+   "FINISH_2": 0.7492625368731564
+  },
+  "runtime_s": 0.0021
+ },
+ "tabu": {
+  "settings": {
+   "iterations": 5000,
+   "stall": 150,
+   "time_cap": 240.0
+  },
+  "runs": [
+   {
+    "seed": 1,
+    "makespan": 290.0,
+    "twt": 8585.0,
+    "on_time": 0.15,
+    "utilization": {
+     "CUT_1": 0.7103448275862069,
+     "CUT_2": 0.6137931034482759,
+     "CUT_3": 0.5517241379310345,
+     "DRILL_1": 0.9206896551724137,
+     "DRILL_2": 0.8793103448275862,
+     "MILL_1": 0.7620689655172413,
+     "MILL_2": 0.7689655172413793,
+     "FINISH_1": 0.8448275862068966,
+     "FINISH_2": 0.9517241379310345
+    },
+    "runtime_s": 20.584,
+    "iterations": 5000,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 2,
+    "makespan": 281.0,
+    "twt": 8525.0,
+    "on_time": 0.1,
+    "utilization": {
+     "CUT_1": 0.697508896797153,
+     "CUT_2": 0.6334519572953736,
+     "CUT_3": 0.604982206405694,
+     "DRILL_1": 0.9217081850533808,
+     "DRILL_2": 0.9395017793594306,
+     "MILL_1": 0.7651245551601423,
+     "MILL_2": 0.8220640569395018,
+     "FINISH_1": 0.9359430604982206,
+     "FINISH_2": 0.8861209964412812
+    },
+    "runtime_s": 21.799,
+    "iterations": 5000,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 3,
+    "makespan": 285.0,
+    "twt": 7059.0,
+    "on_time": 0.225,
+    "utilization": {
+     "CUT_1": 0.656140350877193,
+     "CUT_2": 0.6982456140350877,
+     "CUT_3": 0.5508771929824562,
+     "DRILL_1": 0.9508771929824561,
+     "DRILL_2": 0.8666666666666667,
+     "MILL_1": 0.8736842105263158,
+     "MILL_2": 0.7157894736842105,
+     "FINISH_1": 0.8526315789473684,
+     "FINISH_2": 0.9473684210526315
+    },
+    "runtime_s": 26.996,
+    "iterations": 5000,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 4,
+    "makespan": 288.0,
+    "twt": 8373.0,
+    "on_time": 0.275,
+    "utilization": {
+     "CUT_1": 0.6597222222222222,
+     "CUT_2": 0.5381944444444444,
+     "CUT_3": 0.6770833333333334,
+     "DRILL_1": 0.8819444444444444,
+     "DRILL_2": 0.9236111111111112,
+     "MILL_1": 0.8125,
+     "MILL_2": 0.7638888888888888,
+     "FINISH_1": 0.9166666666666666,
+     "FINISH_2": 0.8819444444444444
+    },
+    "runtime_s": 24.277,
+    "iterations": 5000,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 5,
+    "makespan": 280.0,
+    "twt": 7347.0,
+    "on_time": 0.225,
+    "utilization": {
+     "CUT_1": 0.5821428571428572,
+     "CUT_2": 0.7321428571428571,
+     "CUT_3": 0.6107142857142858,
+     "DRILL_1": 0.9607142857142857,
+     "DRILL_2": 0.9035714285714286,
+     "MILL_1": 0.8928571428571429,
+     "MILL_2": 0.7107142857142857,
+     "FINISH_1": 0.8785714285714286,
+     "FINISH_2": 0.9357142857142857
+    },
+    "runtime_s": 21.232,
+    "iterations": 5000,
+    "stop_reason": "iteration limit"
+   }
+  ],
+  "makespan_mean": 284.8,
+  "makespan_min": 280.0,
+  "makespan_max": 290.0,
+  "twt_mean": 7977.8,
+  "on_time_mean": 0.195,
+  "runtime_mean_s": 22.98
+ },
+ "milp": {
+  "runtime_s": 100.07,
+  "time_limit_s": 100.0,
+  "solver": "HiGHS via scipy.optimize.milp",
+  "variables": 2199,
+  "constraints": 5888,
+  "status": "no feasible decision found (time limit)"
+ },
+ "tabu_tw": {
+  "settings": {
+   "iterations": 5000,
+   "tw_iterations": 2500,
+   "stall": 150,
+   "time_cap": 240.0,
+   "slacks": [
+    0.0,
+    0.06
+   ]
+  },
+  "runs": [
+   {
+    "seed": 1,
+    "slack": 0.0,
+    "makespan": 290.0,
+    "twt": 2975.0,
+    "on_time": 0.475,
+    "runtime_s": 67.926,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 1,
+    "slack": 0.06,
+    "makespan": 300.0,
+    "twt": 1867.0,
+    "on_time": 0.55,
+    "runtime_s": 67.954,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 2,
+    "slack": 0.0,
+    "makespan": 281.0,
+    "twt": 3361.0,
+    "on_time": 0.425,
+    "runtime_s": 67.768,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 2,
+    "slack": 0.06,
+    "makespan": 289.0,
+    "twt": 2143.0,
+    "on_time": 0.575,
+    "runtime_s": 64.269,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 3,
+    "slack": 0.0,
+    "makespan": 285.0,
+    "twt": 3069.0,
+    "on_time": 0.425,
+    "runtime_s": 83.421,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 3,
+    "slack": 0.06,
+    "makespan": 302.0,
+    "twt": 2383.0,
+    "on_time": 0.425,
+    "runtime_s": 79.177,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 4,
+    "slack": 0.0,
+    "makespan": 288.0,
+    "twt": 3036.0,
+    "on_time": 0.575,
+    "runtime_s": 82.744,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 4,
+    "slack": 0.06,
+    "makespan": 303.0,
+    "twt": 2109.0,
+    "on_time": 0.55,
+    "runtime_s": 80.341,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 5,
+    "slack": 0.0,
+    "makespan": 280.0,
+    "twt": 2512.0,
+    "on_time": 0.425,
+    "runtime_s": 70.553,
+    "stop_reason": "iteration limit"
+   },
+   {
+    "seed": 5,
+    "slack": 0.06,
+    "makespan": 296.0,
+    "twt": 2410.0,
+    "on_time": 0.55,
+    "runtime_s": 77.042,
+    "stop_reason": "iteration limit"
+   }
+  ]
+ }
+}

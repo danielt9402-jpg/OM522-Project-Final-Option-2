@@ -1,0 +1,15 @@
+instance: development_medium
+status:   feasible
+computation time (s, includes loading and checking): 10.2
+method: tabu search + tardiness phase (slack 0.000)
+start_solution: earliest_start
+seed: 1
+time_cap_s: 240.0
+iterations: 5000
+tw_iterations: 2500
+restarts: 49
+stop_reason: iteration limit
+phase1_stop_reason: iteration limit
+phase2_stop_reason: iteration limit
+makespan: 120
+total weighted tardiness: 322

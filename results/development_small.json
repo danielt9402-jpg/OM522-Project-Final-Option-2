@@ -1,0 +1,266 @@
+{
+ "instance": "development_small",
+ "operations": 13,
+ "jobs": 5,
+ "load_seconds": 0.007,
+ "rule": {
+  "makespan": 79.0,
+  "twt": 0.0,
+  "on_time": 1.0,
+  "utilization": {
+   "CUT_1": 0.6075949367088608,
+   "CUT_2": 0.0,
+   "CUT_3": 0.3037974683544304,
+   "DRILL_1": 0.6455696202531646,
+   "DRILL_2": 0.11392405063291139,
+   "MILL_1": 0.22784810126582278,
+   "MILL_2": 0.3924050632911392,
+   "FINISH_1": 0.3291139240506329,
+   "FINISH_2": 0.4430379746835443
+  },
+  "runtime_s": 0.0
+ },
+ "tabu": {
+  "settings": {
+   "iterations": 5000,
+   "stall": 150,
+   "time_cap": 240.0
+  },
+  "runs": [
+   {
+    "seed": 1,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "utilization": {
+     "CUT_1": 0.6075949367088608,
+     "CUT_2": 0.0,
+     "CUT_3": 0.3037974683544304,
+     "DRILL_1": 0.6455696202531646,
+     "DRILL_2": 0.11392405063291139,
+     "MILL_1": 0.22784810126582278,
+     "MILL_2": 0.3924050632911392,
+     "FINISH_1": 0.3291139240506329,
+     "FINISH_2": 0.4430379746835443
+    },
+    "runtime_s": 0.0,
+    "iterations": 1,
+    "stop_reason": "no moves"
+   },
+   {
+    "seed": 2,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "utilization": {
+     "CUT_1": 0.6075949367088608,
+     "CUT_2": 0.0,
+     "CUT_3": 0.3037974683544304,
+     "DRILL_1": 0.6455696202531646,
+     "DRILL_2": 0.11392405063291139,
+     "MILL_1": 0.22784810126582278,
+     "MILL_2": 0.3924050632911392,
+     "FINISH_1": 0.3291139240506329,
+     "FINISH_2": 0.4430379746835443
+    },
+    "runtime_s": 0.0,
+    "iterations": 1,
+    "stop_reason": "no moves"
+   },
+   {
+    "seed": 3,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "utilization": {
+     "CUT_1": 0.6075949367088608,
+     "CUT_2": 0.0,
+     "CUT_3": 0.3037974683544304,
+     "DRILL_1": 0.6455696202531646,
+     "DRILL_2": 0.11392405063291139,
+     "MILL_1": 0.22784810126582278,
+     "MILL_2": 0.3924050632911392,
+     "FINISH_1": 0.3291139240506329,
+     "FINISH_2": 0.4430379746835443
+    },
+    "runtime_s": 0.0,
+    "iterations": 1,
+    "stop_reason": "no moves"
+   },
+   {
+    "seed": 4,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "utilization": {
+     "CUT_1": 0.6075949367088608,
+     "CUT_2": 0.0,
+     "CUT_3": 0.3037974683544304,
+     "DRILL_1": 0.6455696202531646,
+     "DRILL_2": 0.11392405063291139,
+     "MILL_1": 0.22784810126582278,
+     "MILL_2": 0.3924050632911392,
+     "FINISH_1": 0.3291139240506329,
+     "FINISH_2": 0.4430379746835443
+    },
+    "runtime_s": 0.0,
+    "iterations": 1,
+    "stop_reason": "no moves"
+   },
+   {
+    "seed": 5,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "utilization": {
+     "CUT_1": 0.6075949367088608,
+     "CUT_2": 0.0,
+     "CUT_3": 0.3037974683544304,
+     "DRILL_1": 0.6455696202531646,
+     "DRILL_2": 0.11392405063291139,
+     "MILL_1": 0.22784810126582278,
+     "MILL_2": 0.3924050632911392,
+     "FINISH_1": 0.3291139240506329,
+     "FINISH_2": 0.4430379746835443
+    },
+    "runtime_s": 0.0,
+    "iterations": 1,
+    "stop_reason": "no moves"
+   }
+  ],
+  "makespan_mean": 79.0,
+  "makespan_min": 79.0,
+  "makespan_max": 79.0,
+  "twt_mean": 0.0,
+  "on_time_mean": 1.0,
+  "runtime_mean_s": 0.0
+ },
+ "milp": {
+  "runtime_s": 0.01,
+  "time_limit_s": 100.0,
+  "solver": "HiGHS via scipy.optimize.milp",
+  "variables": 44,
+  "constraints": 56,
+  "status": "optimal",
+  "makespan": 79.0,
+  "lower_bound": 79.0,
+  "gap": 0.0,
+  "twt": 18.0,
+  "on_time": 0.8,
+  "utilization": {
+   "CUT_1": 0.35443037974683544,
+   "CUT_2": 0.27848101265822783,
+   "CUT_3": 0.3037974683544304,
+   "DRILL_1": 0.6455696202531646,
+   "DRILL_2": 0.11392405063291139,
+   "MILL_1": 0.22784810126582278,
+   "MILL_2": 0.3924050632911392,
+   "FINISH_1": 0.26582278481012656,
+   "FINISH_2": 0.5316455696202531
+  }
+ },
+ "tabu_tw": {
+  "settings": {
+   "iterations": 5000,
+   "tw_iterations": 2500,
+   "stall": 150,
+   "time_cap": 240.0,
+   "slacks": [
+    0.0,
+    0.06
+   ]
+  },
+  "runs": [
+   {
+    "seed": 1,
+    "slack": 0.0,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.0,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 1,
+    "slack": 0.06,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.0,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 2,
+    "slack": 0.0,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.001,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 2,
+    "slack": 0.06,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.0,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 3,
+    "slack": 0.0,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.0,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 3,
+    "slack": 0.06,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.0,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 4,
+    "slack": 0.0,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.001,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 4,
+    "slack": 0.06,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.001,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 5,
+    "slack": 0.0,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.001,
+    "stop_reason": "target reached"
+   },
+   {
+    "seed": 5,
+    "slack": 0.06,
+    "makespan": 79.0,
+    "twt": 0.0,
+    "on_time": 1.0,
+    "runtime_s": 0.0,
+    "stop_reason": "target reached"
+   }
+  ]
+ }
+}

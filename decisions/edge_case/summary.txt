@@ -1,0 +1,4 @@
+instance: edge_case
+status:   no feasible decision found
+method: tabu search + tardiness phase (slack 0.000)
+iterations: 0

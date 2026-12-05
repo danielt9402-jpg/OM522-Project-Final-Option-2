@@ -1,0 +1,6 @@
+{
+ "status": "no feasible decision found",
+ "instance": "edge_case",
+ "iterations": 0,
+ "method": "tabu search + tardiness phase (slack 0.000)"
+}
